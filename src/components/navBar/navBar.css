@@ -1,0 +1,35 @@
+.nav-bar {
+  position: sticky;
+  top: 0;
+  height: 60px;
+  display: flex;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+  justify-content: space-between;
+  color: black;
+  z-index: 1000;
+  background-color: white;
+}
+
+.name {
+  width: 400px;
+  margin: 15px 20px;
+  font-size: 24px;
+  justify-content: center;
+}
+
+.navs {
+  font-size: 12px;
+  list-style: none;
+  display: flex;
+  justify-content: space-evenly;
+  width: 400px;
+}
+
+.navs li {
+  margin: auto 5px;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}

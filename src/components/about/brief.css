@@ -1,0 +1,93 @@
+.brief {
+  position: relative;
+  top: 80px;
+  display: flex;
+  flex-wrap: wrap;
+  box-sizing: border-box;
+}
+
+.left,
+.right {
+  flex: 1 1 500px;
+  min-width: min(400px, 100%);
+  max-width: min(750px, 100%);
+}
+
+.loc {
+  font-size: 14px;
+  font-family: 'JetBrains Mono', monospace;
+  color: grey;
+}
+
+h1 {
+  font-size: 55px;
+  font-family: 'Space Grotesk', sans-serif;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  padding: 0;
+  margin: 0;
+}
+
+p {
+  color: grey;
+}
+
+.brief-btns button {
+  border: 1px solid black;
+  background: transparent;
+  border-radius: 10px;
+  padding: 14px 24px;
+  font: inherit;
+  cursor: pointer;
+  margin: 10px 20px 20px 0;
+}
+
+.brief-btns .view-btn {
+  background: black;
+  color: white;
+  font-weight: bold;
+}
+
+.left {
+  padding: 0 20px;
+}
+
+.right {
+  padding: 0 20px;
+  gap: 16px;
+  display: flex;
+  flex-direction: column;
+}
+
+.left p {
+  font-size: 24px
+}
+
+.now-box {
+  width: 100%;
+  height: 180px;
+  color: white;
+  background-color: black;
+  border-radius: 10px;
+  font-family: monospace;
+  line-height: 1.6;
+  margin: auto;
+  align-items: center;
+  padding: 10px
+}
+
+.now-comment {
+  color: grey;
+}
+
+.now-value {
+  color: dodgerblue;
+}
+
+.portrait {
+  width: 100%;
+  height: 320px;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 12px;
+}
