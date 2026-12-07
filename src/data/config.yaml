@@ -1,0 +1,32 @@
+projects:
+  - name: CloudMine
+    tech_stack:
+      - Python
+      - Flask
+      - SQLite
+      - JavaScript
+      - HTML
+      - CSS
+    highlight: Built a full-stack cloud storage web application with an HTML/CSS/JS frontend and Flask backend APIs for secure file upload, management, and retrieval, deployed in production using Gunicorn.
+    year: 2025
+
+  - name: Home Linux NAS
+    tech_stack:
+      - Linux
+      - Backblaze
+      - RAID 1
+      - Bash
+      - Python
+      - SSH
+    highlight: Built and administered a headless Ubuntu Linux home server with a 24TB RAID 1 array over SSH, hosting Immich, Plex, and Pi-hole while automating weekly encrypted backups to Backblaze.
+    year: 2025
+
+  - name: Scriptorium
+    tech_stack:
+      - Python
+      - Playwright
+      - Click
+      - BeautifulSoup
+      - Bash
+    highlight: Built a Python CLI using Playwright and Chromium to capture multi-page documents into PDFs, processing 1,000 pages in 12 minutes via chunked browser sessions, paired with a portable Bash launcher that auto-provisions the virtual environment, browser, and extension on first run.
+    year: 2026

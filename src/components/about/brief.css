@@ -1,16 +1,17 @@
 .brief {
   position: relative;
   top: 80px;
-  display: flex;
-  flex-wrap: wrap;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(440px, 100%), 1fr));
   box-sizing: border-box;
+  align-items: center;
+  gap: 20px;
 }
 
 .left,
 .right {
   flex: 1 1 500px;
   min-width: min(400px, 100%);
-  max-width: min(750px, 100%);
 }
 
 .loc {
@@ -48,12 +49,7 @@ p {
   font-weight: bold;
 }
 
-.left {
-  padding: 0 20px;
-}
-
 .right {
-  padding: 0 20px;
   gap: 16px;
   display: flex;
   flex-direction: column;
@@ -65,15 +61,17 @@ p {
 
 .now-box {
   width: 100%;
-  height: 180px;
+  height: 200px;
   color: white;
   background-color: black;
   border-radius: 10px;
   font-family: monospace;
   line-height: 1.6;
-  margin: auto;
   align-items: center;
-  padding: 10px
+  grid-column: 1 / -1;
+  min-width: 0;
+  width: auto;
+  padding: 24px;
 }
 
 .now-comment {
@@ -86,8 +84,8 @@ p {
 
 .portrait {
   width: 100%;
-  height: 320px;
+  height: 500px;
   object-fit: cover;
-  object-position: center;
+  object-position: top;
   border-radius: 12px;
 }

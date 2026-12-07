@@ -53,8 +53,8 @@ export default function Brief() {
           src={portrait}
           alt="Portrait of Michael Olufade"
         />
-        <NowBox />      
       </div>
+      <NowBox />
     </div> 
 
   ) 
