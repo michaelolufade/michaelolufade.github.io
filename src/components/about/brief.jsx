@@ -1,14 +1,14 @@
 import './brief.css'
 import { DotOutlineIcon } from "@phosphor-icons/react";
-import portrait from "../../assets/portrait.png";
+import portrait from "../../assets/images/portrait.png";
 
 
 
 const NOW = [
   ["status", "Graduate student"],
   ["studying", "Computational & data science"],
-  ["focus", "Backend systems"],
-  ["open_to", "Backend engineering roles"],
+  ["school", "University of Utah"],
+  ["expected_graduation", "May, 2028"],
   ["based_in", "Salt Lake City, UT"],
 ];
 
@@ -30,7 +30,7 @@ export default function Brief() {
     <div className="brief">
       <div className="left">
         <div className="loc">
-          SOFTWARE ENGINEER 
+          SOFTWARE ENGINEER
           <DotOutlineIcon size={10} weight="fill" />
           SALT LAKE CITY, UT
         </div>
@@ -38,8 +38,8 @@ export default function Brief() {
           Backend Engineer building systems that scale quietly.
         </h1>
         <p>
-          I'm a computational and data science grad student who 
-          enjoys the backend side of software. I'm looking for a 
+          I'm a computational and data science grad student who
+          enjoys the backend side of software. I'm looking for a
           team where I can build and learn.
         </p>
         <div className="brief-btns">
@@ -55,7 +55,7 @@ export default function Brief() {
         />
       </div>
       <NowBox />
-    </div> 
+    </div>
 
-  ) 
+  )
 }

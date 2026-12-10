@@ -4,13 +4,27 @@ import "./projects.css"
 import { ArrowRightIcon } from "@phosphor-icons/react"
 
 
-function Project({ name, stacks, highlight, year }) {
+const images = import.meta.glob('../../assets/images/*', {
+  eager: true,
+  query: '?url',
+  import: 'default',
+});
+
+
+function Project({ name, stacks, highlight, year, img_name }) {
   return (
-  <div className="project" key={name}>
-    <div className="project-img"></div>
+  <div className="project">
+    <img className="project-img" src={images[`../../assets/images/${img_name}.png`]} alt={name}/>
     <p>{year}</p>
     <div className="title">{name}</div>
-    <p>{highlight}</p>  
+    <p>{highlight}</p>
+    <div className="tech-stacks">
+      <ul>
+        {stacks.map(stack => (
+          <li key={`${name}-${stack}`}>{stack}</li>
+        ))}
+      </ul>
+    </div>
   </div>
   )
 }
@@ -26,16 +40,18 @@ export default function Projects() {
         ALL PROJECTS <ArrowRightIcon size={14} weight="light" />
       </button>
     </div>
-    
-    
+
+
     <div className="projects">
-      {parsed.projects.map(item => <Project 
-          name={item.name} 
-          stacks={item.tech_stack} 
-          highlight={item.highlight}
-          year={item.year}/>)}
+      {parsed.projects.map(item => <Project
+          name={item.name} key={item.name}
+          stacks={item.tech_stack}
+          highlight={item.short_desc}
+          year={item.year}
+          img_name={item.img_name}
+      />)}
     </div>
-  </div>
+   </div>
   )
 
 }

@@ -2,7 +2,7 @@ import './navBar.css'
 
 
 export default function NavBar() {
-  
+
 
   return (
   <div className="nav-bar" id="home">
@@ -10,7 +10,7 @@ export default function NavBar() {
       {'</MICHAEL OLUFADE>'}
     </div>
     <ul className="navs">
-      <li><a href="#home">HOME</a></li> 
+      <li><a href="#home">HOME</a></li>
       <li><a href="#about">ABOUT</a></li>
       <li><a href="#exp">EXPERIENCE</a></li>
       <li><a href="#projects">PROJECTS</a></li>

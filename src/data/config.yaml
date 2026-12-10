@@ -9,6 +9,9 @@ projects:
       - CSS
     highlight: Built a full-stack cloud storage web application with an HTML/CSS/JS frontend and Flask backend APIs for secure file upload, management, and retrieval, deployed in production using Gunicorn.
     year: 2025
+    short_desc: A full-stack cloud storage app with a Flask backend, deployed to production with Gunicorn.
+    full_desc: ""
+    img_name: cloudmine
 
   - name: Home Linux NAS
     tech_stack:
@@ -20,6 +23,9 @@ projects:
       - SSH
     highlight: Built and administered a headless Ubuntu Linux home server with a 24TB RAID 1 array over SSH, hosting Immich, Plex, and Pi-hole while automating weekly encrypted backups to Backblaze.
     year: 2025
+    short_desc: A headless Ubuntu server with 24TB RAID 1 running Immich, Plex, and Pi-hole, with encrypted weekly backups.
+    full_desc: ""
+    img_name: server
 
   - name: Scriptorium
     tech_stack:
@@ -30,3 +36,47 @@ projects:
       - Bash
     highlight: Built a Python CLI using Playwright and Chromium to capture multi-page documents into PDFs, processing 1,000 pages in 12 minutes via chunked browser sessions, paired with a portable Bash launcher that auto-provisions the virtual environment, browser, and extension on first run.
     year: 2026
+    short_desc: A Python CLI that captures multi-page documents as PDFs, handling 1,000 pages in 12 minutes.
+    full_desc: ""
+    img_name: scriptorium
+
+selected_work:
+ - 1
+ - 2
+ - 3
+
+stack:
+  Language:
+    - Python
+    - TypeScript
+    - JavaScript
+    - C++
+    - SQL
+    - Bash
+    - HTML
+    - CSS
+  Framework:
+    - React
+    - Flask
+    - Click
+    - BeautifulSoup
+  Database:
+    - SQLite
+    - Amazon Redshift
+  Cloud:
+    - AWS (EC2, S3, IAM, Secrets Manager)
+    - AWS CDK
+    - Backblaze
+  Tooling:
+    - Git
+    - Docker
+    - Jenkins
+    - Gerrit
+    - Linux
+    - SSH
+    - Gunicorn
+    - Playwright
+    - Tableau
+  Testing:
+    - Test infrastructure and QA
+    - Automated security scanning

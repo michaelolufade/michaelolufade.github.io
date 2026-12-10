@@ -17,13 +17,15 @@ h2 {
   border-radius: 20px;
   border: 1px grey;
   border-style: solid;
-
+  padding: 20px;
 }
 
 .projects {
-  grid-template-columns: repeat(auto-fit, minmax(min(400px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fit, minmax(min(420px, 100%), 1fr));
   display: grid;
   gap: 20px;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+
 }
 
 .project:last-child:nth-child(odd) {
@@ -52,18 +54,53 @@ h2 {
 
 .project p {
   font-size: 14px;
-  padding-left: 20px;
+  margin: 0;
+  box-sizing: border-box;
 }
 
 .project-img {
   height: 50%;
   background: grey;
-  margin: 20px;
   border-radius: 12px;
+  object-fit: cover;
+  width: 100%;
+  object-position: left
+}
+
+.project:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.12);
 }
 
 .title {
   font-size: 30px;
-  padding-left: 20px;
   font-weight: 600;
+}
+
+.tech-stacks {
+  min-height: 50px;
+  display: flex;
+}
+
+.tech-stacks ul {
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: flex-start;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+.tech-stacks li {
+  font-family: "JetBrains Mono", monospace;
+  font-size: 12px;
+  line-height: 1;
+  padding: 6px 10px;
+  border: 1px solid #e0e0e0;
+  border-radius: 6px;
+  color: #555;
+  background: #f7f7f7;
 }
